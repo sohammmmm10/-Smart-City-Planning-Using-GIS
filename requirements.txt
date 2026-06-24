@@ -1,0 +1,15 @@
+geopandas
+rasterio
+folium
+osmnx
+scikit-learn
+matplotlib
+seaborn
+shapely
+rasterstats
+numpy
+pandas
+xgboost
+contextily
+joblib
+setuptools

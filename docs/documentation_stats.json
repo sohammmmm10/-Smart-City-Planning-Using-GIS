@@ -1,0 +1,186 @@
+{
+  "city": "Coimbatore, Tamil Nadu, India",
+  "generated": "June 24, 2026",
+  "raw_counts": {
+    "hospitals": 380,
+    "schools": 460,
+    "parks": 98,
+    "roads": 374299,
+    "road_nodes": 149502,
+    "buildings": "Not available",
+    "bus_stops": "Not available",
+    "police": "Not available",
+    "fire_stations": "Not available",
+    "pharmacies": "Not available",
+    "banks": "Not available",
+    "waste_disposal": "Not available"
+  },
+  "grid_cells": 16152,
+  "uai": {
+    "mean": 30.53,
+    "median": 31.33,
+    "std": 7.13,
+    "min": 0.85,
+    "max": 47.25,
+    "underserved_count": 6715,
+    "underserved_pct": 41.6
+  },
+  "class_counts": {
+    "Very Low": 1268,
+    "Low": 13694,
+    "Moderate": 1190,
+    "High": 0,
+    "Very High": 0
+  },
+  "feature_cols": [
+    "dist_hospitals",
+    "dist_schools",
+    "dist_parks",
+    "dist_fire_stations",
+    "dist_police",
+    "dist_bus_stops",
+    "dist_waste_disposal",
+    "dist_pharmacies",
+    "dist_banks",
+    "count_buildings",
+    "count_road_nodes"
+  ],
+  "ml": {
+    "best_model": "XGB",
+    "accuracy_pct": 99.32,
+    "reg_mae": 0.15,
+    "reg_r2": 0.9992,
+    "feature_importance": [
+      [
+        "Count Of Road Nodes",
+        0.4089
+      ],
+      [
+        "Distance To Hospitals",
+        0.3921
+      ],
+      [
+        "Distance To Schools",
+        0.1017
+      ],
+      [
+        "Distance To Parks",
+        0.0973
+      ],
+      [
+        "Distance To Fire Stations",
+        0.0
+      ],
+      [
+        "Distance To Police",
+        0.0
+      ],
+      [
+        "Distance To Bus Stops",
+        0.0
+      ],
+      [
+        "Distance To Waste Disposal",
+        0.0
+      ]
+    ]
+  },
+  "suggestions": {
+    "hospitals": [
+      {
+        "lat": 10.8229,
+        "lon": 77.2934,
+        "uai": 0.8,
+        "priority": 0.6
+      },
+      {
+        "lat": 10.8429,
+        "lon": 77.2834,
+        "uai": 1.8,
+        "priority": 0.6
+      },
+      {
+        "lat": 10.8179,
+        "lon": 77.2934,
+        "uai": 1.0,
+        "priority": 0.595
+      },
+      {
+        "lat": 10.8379,
+        "lon": 77.2834,
+        "uai": 2.1,
+        "priority": 0.593
+      },
+      {
+        "lat": 10.8279,
+        "lon": 77.2884,
+        "uai": 1.5,
+        "priority": 0.593
+      }
+    ],
+    "schools": [
+      {
+        "lat": 10.8179,
+        "lon": 77.2934,
+        "uai": 1.0,
+        "priority": 0.6
+      },
+      {
+        "lat": 10.8229,
+        "lon": 77.2934,
+        "uai": 0.8,
+        "priority": 0.6
+      },
+      {
+        "lat": 10.8129,
+        "lon": 77.2934,
+        "uai": 1.1,
+        "priority": 0.598
+      },
+      {
+        "lat": 10.8079,
+        "lon": 77.2934,
+        "uai": 1.6,
+        "priority": 0.589
+      },
+      {
+        "lat": 10.8129,
+        "lon": 77.2884,
+        "uai": 2.3,
+        "priority": 0.588
+      }
+    ],
+    "parks": [
+      {
+        "lat": 10.2229,
+        "lon": 76.9884,
+        "uai": 18.8,
+        "priority": 0.6
+      },
+      {
+        "lat": 10.2229,
+        "lon": 76.9834,
+        "uai": 19.2,
+        "priority": 0.598
+      },
+      {
+        "lat": 10.2229,
+        "lon": 76.9784,
+        "uai": 19.6,
+        "priority": 0.597
+      },
+      {
+        "lat": 10.2229,
+        "lon": 76.9734,
+        "uai": 20.0,
+        "priority": 0.596
+      },
+      {
+        "lat": 10.2279,
+        "lon": 76.9984,
+        "uai": 19.0,
+        "priority": 0.592
+      }
+    ]
+  }
+}

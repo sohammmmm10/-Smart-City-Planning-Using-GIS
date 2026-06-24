@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+env/
+.venv/
+
+# OSMnx cache
+cache/
+
+# Large raw data files (can be re-downloaded)
+data/raw/roads.geojson
+data/raw/road_nodes.geojson
+data/raw/buildings.geojson
+
+# Processed data (can be regenerated)
+data/processed/*.geojson
+
+# ML models (can be retrained)
+outputs/models/*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+run_log.txt
